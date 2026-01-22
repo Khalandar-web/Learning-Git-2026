@@ -1,0 +1,21 @@
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Shortcuts
+*.lnk
+
+# Docs / Office
+*.docx
+*.pdf
+
+# Temp files
+*.tmp
+*.log
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
